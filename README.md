@@ -1,3 +1,12 @@
+## Acknowledgment
+
+This repository is adapted from the original work by [negativenagesh](https://github.com/negativenagesh).  
+The original project provided the base idea and implementation for arecanut quality classification.  
+This version is being maintained and customized by [Anupam Hegde](https://github.com/anupam-hegde) for further development, experimentation, and learning.
+
+
+
+
 <h1 align='center'>
   🌴 Arecanut Quality Classification 🌴
 </h1>
